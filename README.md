@@ -1,2 +1,1 @@
-# Mayor-Music-Ai
-Make the Best Music Online
+# Music AI Website\n\n1. Set your API key in backend/.env\n2. Run backend and frontend separately.\n
